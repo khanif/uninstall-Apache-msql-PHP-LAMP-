@@ -2,7 +2,7 @@
 
 # This will remove Apache
 sudo service apache2 stop
-sudo apt-get purge apache2 apache2-utils apache2.2-bin apache2-common
+sudo apt-get purge apache2 apache2-utils apache2.2-bin 
 sudo apt remove apache2.*
 sudo apt-get autoremove
 whereis apache2
