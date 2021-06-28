@@ -8,7 +8,7 @@ sudo apt-get autoremove
 whereis apache2
 sudo rm -rf /etc/apache2
 
-# This will remove PHP
+# This will remove PHP version. Type your php version before run below command. I am using php7.2
 sudo apt-get purge `dpkg -l | grep php7.2| awk '{print $2}' |tr "\n" " "`
 sudo apt-get purge php7.*
 sudo apt-get autoremove --purge
