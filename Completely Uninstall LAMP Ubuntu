@@ -1,5 +1,10 @@
-#!/bin/bash
+If your time does not permit the close supervision of your project then i am here for your help related with LAMP or LEMP Stack and others.
+Contact Me For Engaged Your Works: 
+Telegram: https://t.me/LinuxGun
+WhatsApp: https://wa.link/5ow7oz
 
+
+#!/bin/bash
 # This will remove Apache
 sudo service apache2 stop
 sudo apt-get purge apache2 apache2-utils apache2.2-bin 
