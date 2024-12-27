@@ -4,7 +4,7 @@ Telegram: https://t.me/LinuxGun
 
 # Completely Remove Apache Ubuntu
 service apache2 stop
-apt purge apache2 apache2-utils apache2.2-bin 
+apt purge apache2 
 apt remove apache2.*
 apt autoremove
 whereis apache2
